@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6j0603/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 西天譯經三藏朝散大夫試鴻臚卿傳法大師臣施護奉詔譯如是我聞一時大慧菩薩住須彌山頂爾時諸天子等來詣菩薩恭敬圍繞而為聽法時有菩薩名童子相合掌恭敬白大慧菩薩唯願慈悲為我等故說增慧陀羅尼所有一切少智鈍根愚昧衆生令使得聞增彼智慧時大慧菩薩即為宣說陀羅尼曰怛儞也二合他唵引閉祖閉祖鉢囉二合倪也二合嚩哩馱二合儞惹囉惹囉彌馱引嚩哩馱二合儞地哩地哩沒弟嚩哩馱二合彌娑嚩二合引賀引爾時大慧菩薩說此陀羅尼已告童子相言若諸衆生智慧鈍劣根性暗昧多所忘失發志誠心於此增慧陀羅尼受持讀誦書寫供養此人速得廣大智慧明記不忘若人以此真言誦七遍或二七遍加持水三合於卯時飲日日如是飲至七箇月或八箇月自然日記千頌如不恆飲水亦能日記五百頌智慧漸增根性明利爾時童子相菩薩及諸天人信受奉行
+  hash: sha256:74319b4ff6c684bcf3e1fef340683e1f1104f14e195056cebfdcebd0e6f2625b
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 增慧陀羅尼經, id: KR6j0603_T_001-juan-start, juan_n: '001', jhead: 增慧陀羅尼經}
+  - {type: 'cbeta:juan-end', offset: 319, content: 增慧陀羅尼經, id: KR6j0603_T_001-juan-end, juan_n: '001', jhead: 增慧陀羅尼經}
+metadata:
+  title: 增慧陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1372.xml
+    old_id: T21n1372
+hash: sha256:fd9455884461c4458d027646355c5e68c928e3a7c6733009136e20cfd283462e

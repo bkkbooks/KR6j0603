@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0603/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 增慧陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1372.xml
+    old_id: T21n1372
+hash: sha256:2b3400f55847cd301a8dbc2e097613e722cbd16869a7a330cabe953290f80045
