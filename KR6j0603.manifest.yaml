@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0603_000.yaml, hash: 'sha256:2b3400f55847cd301a8dbc2e097613e722cbd16869a7a330cabe953290f80045'}
-  - {seq: 1, filename: KR6j0603_001.yaml, hash: 'sha256:fd9455884461c4458d027646355c5e68c928e3a7c6733009136e20cfd283462e'}
+  - {seq: 1, filename: KR6j0603_001.yaml, hash: 'sha256:3992b7861fe8554dd066e38ead10ead7472807a19622bd7115884f83ef44310a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0603_001.markers.yaml, hash: 'sha256:837f8259ef79fe1c0285822d3badb6a991ef6d3e8ffc2db69ec08065e0fed10c'}
+  - {seq: 0, role: markers, filename: assets/KR6j0603_000.markers.yaml, hash: 'sha256:c6810958c2eefe1da1a3cc842667a6aa3cdc5de9f9d6cd952cdeb464b7ed9113'}
+  - {seq: 1, role: markers, filename: assets/KR6j0603_001.markers.yaml, hash: 'sha256:cc3ad2da8ca008bde7e139b045f6b1423e24c99e3e4791a836444715d637b5eb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 增慧陀羅尼經
   type: juan
   level: 1
-hash: sha256:7ce8197b3172e152dadd4c0eba942a3ff364187ba68b366c0ac3e8eb70709ae7
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:db2feac7f4dcd283064540e05ad46a1444adc5f6157b0087adeff81b6828c886
